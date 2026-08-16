@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-primary: #1A2F23;
+  --color-brand-accent: #D4E79E;
+  --color-neutral-background: #ffffff;
+  --font-primary: "Playfair Display", serif;
+  --font-secondary: "Inter Tight", sans-serif;
+  --radius-wix-lg: 18.8px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-secondary);
+  background: var(--color-neutral-background);
+  color: var(--color-brand-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scroll Reveal Animations */
+.animate-on-scroll-hidden {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-on-scroll-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Button hover arrow animation */
+.custom-button-hover:hover .arrow-icon {
+  transform: translate(4px, -4px);
+}
+
+/* Hero section */
+#hero-section {
+  background-color: transparent;
+}
+
+@media (min-width: 1024px) {
+  #hero-section {
+    height: 423.5px;
+  }
+}
